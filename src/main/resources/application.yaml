@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: elastic-search-demo
+  elasticsearch:
+    uris: http://127.0.0.1:9200
